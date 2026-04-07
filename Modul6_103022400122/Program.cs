@@ -92,6 +92,18 @@ namespace Modul6_103022400122
             user1.AddTrackToPlaylist(track10);
             Console.WriteLine("Informasi setelah menambahkan track ke playlist user: ");
             user1.PrintUserInfo();
+
+            Console.WriteLine(" ");
+            Console.WriteLine("Informasi awal: ");
+            track1.PrintTrackInfo();
+            Console.WriteLine("Menambahkan 25.000.000 views secara berulang kali hingga melebihi batas");
+            for(int i = 0; i < 200; i++)
+            {
+                track1.IncreasePlayCount(25000000);
+            }
+            Console.WriteLine(" ");
+            Console.WriteLine("Informasi setelah ditambah play count: ");
+            track1.PrintTrackInfo();
         }
     }
 }
